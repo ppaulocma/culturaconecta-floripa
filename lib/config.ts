@@ -7,7 +7,7 @@
 //  Copie esse endereço final e cole aqui, depois faça commit + push de novo
 //  para o QR Code apontar para o lugar certo.
 // ============================================================================
-export const SITE_URL = "https://SEU-USUARIO.github.io/culturaconecta-floripa/";
+export const SITE_URL = "https://ppaulocma.github.io/culturaconecta-floripa/";
 
 // basePath injetado pelo next.config.js (vazio em dev, "/NOME-DO-REPO" no Pages).
 // Use para prefixar caminhos de imagens locais em /public.
