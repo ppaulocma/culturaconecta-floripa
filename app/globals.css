@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: theme("colors.areia");
+  color: theme("colors.grafite");
+}
+
+/* Foco visível consistente para acessibilidade por teclado */
+:focus-visible {
+  outline-offset: 2px;
+}
+
+/* Utilitário simples para limitar linhas (line-clamp já existe no Tailwind 3.3+) */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "seed-cic-orquestra",
+    "titulo": "Orquestra Sinfônica de Santa Catarina — Concerto de Gala",
+    "dataTexto": "12 de julho de 2026",
+    "dataISO": "2026-07-12",
+    "local": "CIC — Centro Integrado de Cultura, Agronômica",
+    "categoria": "Música",
+    "imagem": "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.cultura.sc.gov.br/"
+  },
+  {
+    "id": "seed-masc-exposicao",
+    "titulo": "Exposição \"Ilha em Cores\" — arte catarinense contemporânea",
+    "dataTexto": "01 de junho a 30 de agosto de 2026",
+    "dataISO": "2026-06-01",
+    "local": "MASC — Museu de Arte de Santa Catarina, Agronômica",
+    "categoria": "Exposição",
+    "imagem": "https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.masc.sc.gov.br/"
+  },
+  {
+    "id": "seed-feira-lagoa",
+    "titulo": "Feira de Artesanato da Lagoa da Conceição",
+    "dataTexto": "Sábados, a partir de 21 de junho de 2026",
+    "dataISO": "2026-06-21",
+    "local": "Centrinho da Lagoa da Conceição",
+    "categoria": "Feira/Artesanato",
+    "imagem": "https://images.unsplash.com/photo-1513125370-3460ebe3401b?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.pmf.sc.gov.br/"
+  },
+  {
+    "id": "seed-tac-teatro",
+    "titulo": "Peça \"Manezinho — Histórias da Ilha\" no Teatro Álvaro de Carvalho",
+    "dataTexto": "05 de julho de 2026, 20h",
+    "dataISO": "2026-07-05",
+    "local": "Teatro Álvaro de Carvalho (TAC), Centro",
+    "categoria": "Teatro",
+    "imagem": "https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.fcc.sc.gov.br/"
+  },
+  {
+    "id": "seed-cic-cinema",
+    "titulo": "Mostra de Cinema Catarinense — sessões gratuitas",
+    "dataTexto": "18 a 22 de julho de 2026",
+    "dataISO": "2026-07-18",
+    "local": "Cinema do CIC, Agronômica",
+    "categoria": "Cinema",
+    "imagem": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.cultura.sc.gov.br/"
+  },
+  {
+    "id": "seed-largo-alfandega",
+    "titulo": "Feira de Economia Criativa no Largo da Alfândega",
+    "dataTexto": "28 de junho de 2026",
+    "dataISO": "2026-06-28",
+    "local": "Largo da Alfândega, Centro",
+    "categoria": "Feira/Artesanato",
+    "imagem": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.pmf.sc.gov.br/"
+  },
+  {
+    "id": "seed-badesc-show",
+    "titulo": "Sarau MPB na Fundação Cultural Badesc",
+    "dataTexto": "10 de julho de 2026, 19h30",
+    "dataISO": "2026-07-10",
+    "local": "Fundação Cultural Badesc, Centro",
+    "categoria": "Música",
+    "imagem": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.badesc.gov.br/cultural/"
+  },
+  {
+    "id": "seed-mercado-publico",
+    "titulo": "Roda de Samba no Mercado Público de Florianópolis",
+    "dataTexto": "Sextas-feiras de julho de 2026",
+    "dataISO": "2026-07-03",
+    "local": "Mercado Público, Centro",
+    "categoria": "Música",
+    "imagem": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.pmf.sc.gov.br/"
+  },
+  {
+    "id": "seed-palacio-exposicao",
+    "titulo": "Visita guiada ao Palácio Cruz e Sousa — Museu Histórico de SC",
+    "dataTexto": "Terças a domingos, 2026",
+    "dataISO": "2026-06-24",
+    "local": "Palácio Cruz e Sousa, Praça XV, Centro",
+    "categoria": "Exposição",
+    "imagem": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.cultura.sc.gov.br/"
+  },
+  {
+    "id": "seed-circo-coqueiros",
+    "titulo": "Festival de Circo e Teatro de Rua em Coqueiros",
+    "dataTexto": "26 e 27 de julho de 2026",
+    "dataISO": "2026-07-26",
+    "local": "Praça de Coqueiros, Continente",
+    "categoria": "Teatro",
+    "imagem": "https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=1200&q=70",
+    "fonte": "CulturaConecta (seed)",
+    "url": "https://www.pmf.sc.gov.br/"
+  }
+]

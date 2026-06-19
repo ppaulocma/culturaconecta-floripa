@@ -1,0 +1,66 @@
+[
+  {
+    "id": "cic",
+    "nome": "CIC — Centro Integrado de Cultura",
+    "tipo": "Complexo cultural",
+    "endereco": "Av. Gov. Irineu Bornhausen, 5600 — Agronômica, Florianópolis",
+    "descricao": "Maior complexo cultural do Estado: teatro, cinema, galerias e o MASC.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Centro+Integrado+de+Cultura+Florianopolis"
+  },
+  {
+    "id": "tac",
+    "nome": "Teatro Álvaro de Carvalho (TAC)",
+    "tipo": "Teatro histórico",
+    "endereco": "Rua Anita Garibaldi, 215 — Centro, Florianópolis",
+    "descricao": "Teatro mais antigo de Santa Catarina, inaugurado em 1875.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teatro+Alvaro+de+Carvalho+Florianopolis"
+  },
+  {
+    "id": "masc",
+    "nome": "MASC — Museu de Arte de Santa Catarina",
+    "tipo": "Museu de arte",
+    "endereco": "Av. Gov. Irineu Bornhausen, 5600 (CIC) — Agronômica, Florianópolis",
+    "descricao": "Acervo de arte catarinense moderna e contemporânea dentro do CIC.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Museu+de+Arte+de+Santa+Catarina+Florianopolis"
+  },
+  {
+    "id": "palacio-cruz-sousa",
+    "nome": "Museu Histórico de SC — Palácio Cruz e Sousa",
+    "tipo": "Museu histórico",
+    "endereco": "Praça XV de Novembro, 227 — Centro, Florianópolis",
+    "descricao": "Antigo palácio do governo, hoje museu com mobiliário e arte do século XIX.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Palacio+Cruz+e+Sousa+Florianopolis"
+  },
+  {
+    "id": "mercado-publico",
+    "nome": "Mercado Público de Florianópolis",
+    "tipo": "Patrimônio histórico e gastronômico",
+    "endereco": "Rua Jerônimo Coelho, 60 — Centro, Florianópolis",
+    "descricao": "Boxes de gastronomia ilhoa, música ao vivo e artesanato desde 1898.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mercado+Publico+de+Florianopolis"
+  },
+  {
+    "id": "casa-da-memoria",
+    "nome": "Casa da Memória",
+    "tipo": "Centro de documentação",
+    "endereco": "Rua Padre Miguelinho, 58 — Centro, Florianópolis",
+    "descricao": "Arquivo e espaço de preservação da história e da memória da cidade.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Casa+da+Memoria+Florianopolis"
+  },
+  {
+    "id": "badesc",
+    "nome": "Fundação Cultural Badesc",
+    "tipo": "Centro cultural",
+    "endereco": "Rua Visconde de Ouro Preto, 216 — Centro, Florianópolis",
+    "descricao": "Galerias de arte, cineclube e saraus em um casarão histórico do Centro.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fundacao+Cultural+Badesc+Florianopolis"
+  },
+  {
+    "id": "largo-alfandega",
+    "nome": "Largo da Alfândega",
+    "tipo": "Espaço público / feiras",
+    "endereco": "Largo da Alfândega — Centro, Florianópolis",
+    "descricao": "Praça em frente à Alfândega histórica, palco de feiras e eventos culturais.",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Largo+da+Alfandega+Florianopolis"
+  }
+]
