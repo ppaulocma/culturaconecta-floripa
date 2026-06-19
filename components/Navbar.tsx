@@ -12,7 +12,6 @@ const LINKS = [
   { href: "/espacos", label: "Espaços" },
   { href: "/galeria", label: "Galeria" },
   { href: "/sobre", label: "Sobre" },
-  { href: "/contato", label: "Contato" },
 ];
 
 export default function Navbar() {
